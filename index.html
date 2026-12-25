@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G0986 - Hydra Autoclave</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>HYDRA AUTOCLAVE</h1>
+        <p class="subtitle">Emergency Steam Control System</p>
+
+        <div class="hud">
+            <div>Level: <span id="level">1</span></div>
+            <div>Pressure: <span id="pressure">20</span>%</div>
+            <div>Time: <span id="timer">120</span>s</div>
+            <div>Trays: <span id="trays">0/1</span></div>
+        </div>
+
+        <div class="game-area">
+            <canvas id="gameCanvas" width="900" height="500"></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="upBtn">Increase Pressure</button>
+            <button id="downBtn">Decrease Pressure</button>
+            <button id="cycleBtn">Cycle Valve</button>
+            <button id="restartBtn">Restart</button>
+        </div>
+
+        <div id="message">
+            Welcome! Press Start Game to begin.
+        </div>
+
+        <button id="startBtn">Start Game</button>
+
+        <div class="instructions">
+            <h3>How to Play</h3>
+            <p>1. Adjust pressure using the increase and decrease buttons.</p>
+            <p>2. Keep pressure inside the safe zone.</p>
+            <p>3. Cycle the valve to sterilize the tray.</p>
+            <p>4. Complete all trays before the timer reaches zero.</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

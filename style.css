@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071c2b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.game-container {
+    max-width: 1000px;
+    margin: auto;
+    background: #102e40;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #1b7185;
+}
+
+h1 {
+    color: #55e6e6;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    color: #b5dce5;
+    margin-bottom: 20px;
+}
+
+.hud {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #061b29;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.hud span {
+    color: #55e6e6;
+    font-weight: bold;
+}
+
+.game-area {
+    width: 100%;
+    overflow: hidden;
+    border: 3px solid #318da0;
+    border-radius: 8px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #0a3548;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #087f8c;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #10a9b5;
+}
+
+#startBtn {
+    background: #20a45b;
+    min-width: 150px;
+}
+
+#startBtn:hover {
+    background: #2bc875;
+}
+
+#restartBtn {
+    background: #b94a48;
+}
+
+#message {
+    background: #061b29;
+    color: #ffe58a;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 6px;
+    min-height: 45px;
+}
+
+.instructions {
+    background: #0a2636;
+    text-align: left;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+.instructions h3 {
+    color: #55e6e6;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+    }
+
+    .game-container {
+        padding: 10px;
+    }
+
+    .hud {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 13px;
+        padding: 10px;
+    }
+}
